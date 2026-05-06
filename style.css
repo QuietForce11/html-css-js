@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(179, 179, 179);
+    font: normal 16px Arial, Helvetica, sans-serif;
+    line-height: 1.6em;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.box-1{
+    background:#333;
+    color:#ffff;
+    border: 5px rgb(17, 0, 255) solid;
+    padding: 20px;
+    margin: 20px;
+}
+.box-1 h1{
+    font-family: Tahoma;
+    font-weight: 800;
+    font-style: italic;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    word-spacing: 1em;
+}
